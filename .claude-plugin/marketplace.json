@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Kugamon's marketplace of open-source skills and plugins for the Salesforce ecosystem.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "salesforce-isv",
       "source": "./plugins/salesforce-isv",
-      "description": "Reusable skills for Salesforce ISVs and consulting partners \u2014 starting with user-facing message cataloging and grammar auditing for managed packages.",
-      "version": "1.1.0",
+      "description": "Reusable skills for Salesforce ISVs and consulting partners \u2014 user-facing message cataloging and grammar auditing, and field Help Text and Descriptions for managed packages.",
+      "version": "1.2.0",
       "category": "salesforce",
       "tags": [
         "salesforce",
@@ -21,7 +21,8 @@
         "quote-to-cash",
         "managed-package",
         "appexchange",
-        "agent-skills"
+        "agent-skills",
+        "field-help-text"
       ],
       "homepage": "https://github.com/kugamon/salesforce-isv-skills"
     }

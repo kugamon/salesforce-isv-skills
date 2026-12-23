@@ -1,0 +1,31 @@
+{
+  "_about": "Config for the sf-field-text scripts, written for the invented package in the standard template. Replace every value with your package's. Keys starting with _ are ignored.",
+  "namespace": "exbill",
+  "product": "Example Billing",
+  "vendor": "Example Billing",
+  "_vendor": "The name field text uses for the product's own actions (\"Set by Example Billing\"). The checker suggests it in place of \"the system\".",
+  "staff_objects": ["exbill__Internal_Settings__c"],
+  "_staff_objects": "Protected custom settings whose fields are written for your staff (standard 4.6), by API name with the namespace prefix.",
+  "hidden_settings": ["Gateway Settings"],
+  "_hidden_settings": "Custom setting names that customer-facing text must not name (standard 4.4). Protected settings in the inventory are added automatically.",
+  "staff_only_terms": ["Skip Posting Job"],
+  "_staff_only_terms": "Names of settings or features for your staff only, never mentioned in customer-facing text.",
+  "record_names": ["Billing Settings"],
+  "_record_names": "Record names besides the object labels in the inventory, for the record-name-run-into-field-name rule (4.5).",
+  "extra_labels": ["Amount", "Close Date", "Owner", "Bill To"],
+  "_extra_labels": "Field names besides the inventory's labels, such as standard fields, for the same rule.",
+  "internal_reference_patterns": ["\\bBILL-\\d+\\b"],
+  "_internal_reference_patterns": "Regular expressions for ticket numbers or internal document references that must never appear in field text.",
+  "word_list": [
+    {"avoid": "\\bBilling Setting\\b(?!s)", "use": "Billing Settings"},
+    {"avoid": "\\bInvoice Line Item\\b", "use": "Invoice Line"},
+    {"avoid": "\\bsend page\\b", "use": "[Send Invoice]", "severity": "look"}
+  ],
+  "_word_list": "The word list entries a script can catch: a regular expression to avoid and the name to use. severity is rule (default) or look; in is GH (default), G or H.",
+  "object_order": ["exbill__Invoice__c", "exbill__Invoice_Line__c", "exbill__Payment_Plan__c"],
+  "_object_order": "Optional: objects first in the inventory, in this order. The rest follow: custom objects, standard objects, then custom settings, each by label.",
+  "object_labels": {},
+  "_object_labels": "Optional: object labels by API name, when the source has none.",
+  "groups": {},
+  "_groups": "Optional: the Group column by object API name."
+}

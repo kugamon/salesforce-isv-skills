@@ -10,6 +10,7 @@ This repository is both a **Claude plugin** (`salesforce-isv`) and a **marketpla
 |---|---|
 | [sf-message-catalog](plugins/salesforce-isv/skills/sf-message-catalog) | Generates a customer-facing catalog of every user-facing error, warning, info, and confirmation message in a Salesforce managed package. |
 | [sf-message-grammar-audit](plugins/salesforce-isv/skills/sf-message-grammar-audit) | Audits every user-facing message in a Salesforce managed package for grammatical issues and produces a prioritized remediation report. |
+| [sf-field-text](plugins/salesforce-isv/skills/sf-field-text) | Writes, checks and saves the Help Text and Description of every custom field in a Salesforce managed package, to a house standard, and keeps them true as the code changes. |
 
 ## Installation
 
@@ -66,6 +67,13 @@ plugins/
         CHANGELOG.md            <-- version history
       sf-message-grammar-audit/
         ...
+      sf-field-text/
+        SKILL.md
+        README.md
+        CHANGELOG.md
+        templates/              <-- files a skill copies into your project
+        references/             <-- detail the SKILL.md points to
+        scripts/                <-- supporting scripts
 LICENSE                         <-- MIT, applies to the whole repo
 CONTRIBUTING.md
 README.md                       <-- this file

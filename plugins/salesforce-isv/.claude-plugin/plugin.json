@@ -14,9 +14,10 @@
     "salesforce-isv",
     "quote-to-cash",
     "managed-package",
+    "field-help-text",
     "kugamon",
     "agent-skills"
   ],
   "skills": "./skills",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
